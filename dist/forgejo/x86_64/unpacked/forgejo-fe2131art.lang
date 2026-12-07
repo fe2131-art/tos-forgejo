@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Forgejo TOS 7 Docker application.
+# File name MUST be: forgejo.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# fe2131-art is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo 是一款为 TerraMaster NAS 打造的自托管 Git 服务，是 Gitea 的社区分支。您可以在自己的 NAS 上托管代码仓库，提供 Web 界面、议题、拉取请求、Wiki 与内置 CI（Forgejo Actions）。基于 Codeberg 官方容器仓库的 Forgejo 官方 Docker 镜像（GPL-3.0-or-later 许可证）打包。首次运行时，请在 Web 安装向导中创建管理员账号。"
+
+[zh-hk]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo 是一款為 TerraMaster NAS 打造的自託管 Git 服務，是 Gitea 的社群分支。您可以在自己的 NAS 上託管程式碼倉庫，提供網頁介面、議題、合併請求、Wiki 與內建 CI（Forgejo Actions）。基於 Codeberg 官方容器倉庫的 Forgejo 官方 Docker 映像（GPL-3.0-or-later 授權）打包。首次運行時，請在網頁安裝精靈中建立管理員帳號。"
+
+[en-us]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo is a self-hosted Git service for your TerraMaster NAS, a community fork of Gitea. Host your own repositories with a web interface, issues, pull requests, wikis and built-in CI (Forgejo Actions). Packaged from the official Forgejo Docker image on the Codeberg container registry (GPL-3.0-or-later). On first run, create your administrator account in the web installer."
+
+[ko-kr]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo는 TerraMaster NAS를 위한 자체 호스팅 Git 서비스로, Gitea의 커뮤니티 포크입니다. 웹 인터페이스, 이슈, 풀 리퀘스트, 위키, 내장 CI(Forgejo Actions)와 함께 자신의 저장소를 호스팅하세요. Codeberg 공식 컨테이너 레지스트리의 공식 Forgejo Docker 이미지(GPL-3.0-or-later 라이선스)를 기반으로 패키징되었습니다. 첫 실행 시 웹 설치 마법사에서 관리자 계정을 만드세요."
+
+[ja-jp]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo は TerraMaster NAS 向けのセルフホスト型 Git サービスで、Gitea のコミュニティフォークです。Web インターフェース、Issue、プルリクエスト、Wiki、組み込み CI（Forgejo Actions）を備えた自分のリポジトリをホストできます。Codeberg 公式コンテナレジストリの公式 Forgejo Docker イメージ（GPL-3.0-or-later ライセンス）を基にパッケージ化しました。初回起動時に Web インストーラーで管理者アカウントを作成してください。"
+
+[de-de]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo ist ein selbst gehosteter Git-Dienst für Ihr TerraMaster NAS, ein Community-Fork von Gitea. Hosten Sie Ihre eigenen Repositories mit Weboberfläche, Issues, Pull-Requests, Wikis und integrierter CI (Forgejo Actions). Paketiert aus dem offiziellen Forgejo-Docker-Image in der Codeberg-Container-Registry (GPL-3.0-or-later-Lizenz). Legen Sie beim ersten Start im Web-Installer Ihr Administratorkonto an."
+
+[fr-fr]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo est un service Git auto-hébergé pour votre NAS TerraMaster, un fork communautaire de Gitea. Hébergez vos propres dépôts avec une interface web, des tickets, des pull requests, des wikis et une CI intégrée (Forgejo Actions). Package créé à partir de l'image Docker officielle Forgejo du registre de conteneurs Codeberg (licence GPL-3.0-or-later). Lors du premier lancement, créez votre compte administrateur dans l'installateur web."
+
+[it-it]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo è un servizio Git self-hosted per il tuo NAS TerraMaster. Ospita i tuoi repository con interfaccia web, issue, pull request, wiki e CI integrata (Forgejo Actions). Pacchetto basato sull'immagine Docker ufficiale di Forgejo (licenza GPL-3.0-or-later). Al primo avvio, crea il tuo account amministratore nel programma di installazione web."
+
+[es-es]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo es un servicio Git autohospedado para tu NAS TerraMaster, un fork comunitario de Gitea. Aloja tus propios repositorios con interfaz web, incidencias, pull requests, wikis y CI integrada (Forgejo Actions). Empaquetado desde la imagen Docker oficial de Forgejo en el registro de contenedores de Codeberg (licencia GPL-3.0-or-later). En el primer inicio, crea tu cuenta de administrador en el instalador web."
+
+[hu-hu]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "A Forgejo egy önkiszolgáló Git-szolgáltatás TerraMaster NAS eszközökhöz. Saját tárolókat üzemeltethet webes felülettel, hibajegyekkel, pull requestekkel, wikikkel és beépített CI-vel (Forgejo Actions). A hivatalos Forgejo Docker-kép (GPL-3.0-or-later licenc) alapján csomagolva. Első indításkor hozza létre rendszergazdai fiókját a webes telepítőben."
+
+[pl-pl]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo to samodzielnie hostowana usługa Git dla Twojego NAS TerraMaster. Hostuj własne repozytoria z interfejsem internetowym, zgłoszeniami, pull requestami, wiki i wbudowanym CI (Forgejo Actions). Spakowano na podstawie oficjalnego obrazu Docker Forgejo (licencja GPL-3.0-or-later). Przy pierwszym uruchomieniu utwórz konto administratora w instalatorze internetowym."
+
+[tr-tr]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo, TerraMaster NAS'ınız için kendi kendine barındırılan bir Git hizmetidir. Web arayüzü, sorunlar, çekme istekleri, vikiler ve yerleşik CI (Forgejo Actions) ile kendi depolarınızı barındırın. Resmi Forgejo Docker görüntüsünden (GPL-3.0-or-later lisansı) paketlenmiştir. İlk çalıştırmada web yükleyicisinde yönetici hesabınızı oluşturun."
+
+[ru-ru]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo — это автономный Git-сервис для вашего NAS TerraMaster. Размещайте собственные репозитории с веб-интерфейсом, задачами, pull request'ами, вики и встроенным CI (Forgejo Actions). Пакет собран из официального Docker-образа Forgejo (лицензия GPL-3.0-or-later). При первом запуске создайте учётную запись администратора в веб-установщике."
+
+[pt-pt]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "O Forgejo é um serviço Git autoalojado para o seu NAS TerraMaster. Aloje os seus próprios repositórios com interface web, problemas, pull requests, wikis e CI integrada (Forgejo Actions). Empacotado a partir da imagem Docker oficial do Forgejo (licença GPL-3.0-or-later). Na primeira execução, crie a sua conta de administrador no instalador web."
+
+[cs-cz]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo is a self-hosted Git service for your TerraMaster NAS, a community fork of Gitea. Host your own repositories with a web interface, issues, pull requests, wikis and built-in CI (Forgejo Actions). Packaged from the official Forgejo Docker image on the Codeberg container registry (GPL-3.0-or-later). On first run, create your administrator account in the web installer."
+
+[da-dk]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo is a self-hosted Git service for your TerraMaster NAS, a community fork of Gitea. Host your own repositories with a web interface, issues, pull requests, wikis and built-in CI (Forgejo Actions). Packaged from the official Forgejo Docker image on the Codeberg container registry (GPL-3.0-or-later). On first run, create your administrator account in the web installer."
+
+[nl-nl]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo is a self-hosted Git service for your TerraMaster NAS, a community fork of Gitea. Host your own repositories with a web interface, issues, pull requests, wikis and built-in CI (Forgejo Actions). Packaged from the official Forgejo Docker image on the Codeberg container registry (GPL-3.0-or-later). On first run, create your administrator account in the web installer."
+
+[nb-no]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo is a self-hosted Git service for your TerraMaster NAS, a community fork of Gitea. Host your own repositories with a web interface, issues, pull requests, wikis and built-in CI (Forgejo Actions). Packaged from the official Forgejo Docker image on the Codeberg container registry (GPL-3.0-or-later). On first run, create your administrator account in the web installer."
+
+[sv-se]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo is a self-hosted Git service for your TerraMaster NAS, a community fork of Gitea. Host your own repositories with a web interface, issues, pull requests, wikis and built-in CI (Forgejo Actions). Packaged from the official Forgejo Docker image on the Codeberg container registry (GPL-3.0-or-later). On first run, create your administrator account in the web installer."
+
+[el-gr]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo is a self-hosted Git service for your TerraMaster NAS, a community fork of Gitea. Host your own repositories with a web interface, issues, pull requests, wikis and built-in CI (Forgejo Actions). Packaged from the official Forgejo Docker image on the Codeberg container registry (GPL-3.0-or-later). On first run, create your administrator account in the web installer."
+
+[ro-ro]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo is a self-hosted Git service for your TerraMaster NAS, a community fork of Gitea. Host your own repositories with a web interface, issues, pull requests, wikis and built-in CI (Forgejo Actions). Packaged from the official Forgejo Docker image on the Codeberg container registry (GPL-3.0-or-later). On first run, create your administrator account in the web installer."
+
+[th-th]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo is a self-hosted Git service for your TerraMaster NAS, a community fork of Gitea. Host your own repositories with a web interface, issues, pull requests, wikis and built-in CI (Forgejo Actions). Packaged from the official Forgejo Docker image on the Codeberg container registry (GPL-3.0-or-later). On first run, create your administrator account in the web installer."
+
+[vi-vn]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo is a self-hosted Git service for your TerraMaster NAS, a community fork of Gitea. Host your own repositories with a web interface, issues, pull requests, wikis and built-in CI (Forgejo Actions). Packaged from the official Forgejo Docker image on the Codeberg container registry (GPL-3.0-or-later). On first run, create your administrator account in the web installer."
+
+[id-id]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo is a self-hosted Git service for your TerraMaster NAS, a community fork of Gitea. Host your own repositories with a web interface, issues, pull requests, wikis and built-in CI (Forgejo Actions). Packaged from the official Forgejo Docker image on the Codeberg container registry (GPL-3.0-or-later). On first run, create your administrator account in the web installer."
+
+[ar-sa]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo is a self-hosted Git service for your TerraMaster NAS, a community fork of Gitea. Host your own repositories with a web interface, issues, pull requests, wikis and built-in CI (Forgejo Actions). Packaged from the official Forgejo Docker image on the Codeberg container registry (GPL-3.0-or-later). On first run, create your administrator account in the web installer."
+
+[he-il]
+name = "Forgejo"
+auth = "fe2131-art"
+descript = "Forgejo is a self-hosted Git service for your TerraMaster NAS, a community fork of Gitea. Host your own repositories with a web interface, issues, pull requests, wikis and built-in CI (Forgejo Actions). Packaged from the official Forgejo Docker image on the Codeberg container registry (GPL-3.0-or-later). On first run, create your administrator account in the web installer."

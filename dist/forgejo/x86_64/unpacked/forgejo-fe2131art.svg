@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="56" y="56" width="400" height="400" rx="96" fill="#7c2d12"/>
+  <!-- Original anvil motif (drawn for this package; not the upstream logo) -->
+  <path d="M96 176 L416 176 L416 216 L296 216 L296 304 L352 304 L352 352 L160 352 L160 304 L216 304 L216 216 L128 216 L64 196 Z" fill="#ffffff"/>
+  <!-- Forge sparks above the anvil -->
+  <circle cx="176" cy="128" r="14" fill="#fbbf24"/>
+  <circle cx="256" cy="104" r="14" fill="#fbbf24"/>
+  <circle cx="336" cy="128" r="14" fill="#fbbf24"/>
+</svg>
